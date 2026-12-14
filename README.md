@@ -9,9 +9,9 @@ telco-churn-classification/
 ├── data/
 │   └── WA_Fn-UseC_-Telco-Customer-Churn.csv
 ├── notebooks/
-│   ├── 01_eda.ipynb        Task 1 - exploratory data analysis
-│   ├── 02_models.ipynb     Task 2 - preprocessing, tuning, evaluation
-│   └── 03_ethics.ipynb     Task 3 - fairness audit, AI ethics, limitations
+│   ├── task01_eda.ipynb        Task 1 - exploratory data analysis
+│   ├── task02_models.ipynb     Task 2 - preprocessing, tuning, evaluation
+│   └── task03_ethics.ipynb     Task 3 - fairness audit, AI ethics, limitations
 ├── results/                tables saved by the notebooks (csv / json)
 ├── requirements.txt
 ├── .gitignore
