@@ -1,0 +1,18 @@
+{
+  "KNN": {
+    "n_neighbors": 31,
+    "p": 1,
+    "weights": "uniform"
+  },
+  "Logistic Regression": {
+    "C": 0.01,
+    "class_weight": "balanced"
+  },
+  "Random Forest": {
+    "n_estimators": 300,
+    "min_samples_leaf": 10,
+    "max_features": 0.3,
+    "max_depth": null,
+    "class_weight": "balanced_subsample"
+  }
+}

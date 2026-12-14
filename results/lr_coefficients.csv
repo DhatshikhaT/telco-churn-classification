@@ -1,0 +1,54 @@
+feature,coefficient
+numbers__tenure,-0.49533274295433455
+numbers__MonthlyCharges,0.2002000287323205
+numbers__TotalCharges,-0.12213064177016479
+numbers__n_addon_services,-0.0713983260152733
+numbers__avg_monthly_spend,0.2002917605216119
+numbers__charge_vs_history,-0.011356570419089903
+categories__gender_Female,-0.012157938527904262
+categories__gender_Male,0.011662315382437208
+categories__SeniorCitizen_No,-0.08756152779033638
+categories__SeniorCitizen_Yes,0.08706590464486941
+categories__Partner_No,0.013413719430648693
+categories__Partner_Yes,-0.013909342576115667
+categories__Dependents_No,0.10012840365604063
+categories__Dependents_Yes,-0.10062402680150752
+categories__PhoneService_No,0.09587424980779768
+categories__PhoneService_Yes,-0.09636987295326492
+categories__MultipleLines_No,-0.14395857088985614
+categories__MultipleLines_No phone service,0.09587424980779768
+categories__MultipleLines_Yes,0.04758869793659122
+categories__InternetService_DSL,-0.20677364178651483
+categories__InternetService_Fiber optic,0.26607748404418324
+categories__InternetService_No,-0.0597994654031358
+categories__OnlineSecurity_No,0.2238480529580098
+categories__OnlineSecurity_No internet service,-0.0597994654031358
+categories__OnlineSecurity_Yes,-0.16454421070034106
+categories__OnlineBackup_No,0.1036213075580146
+categories__OnlineBackup_No internet service,-0.0597994654031358
+categories__OnlineBackup_Yes,-0.0443174653003458
+categories__DeviceProtection_No,0.059186748285675266
+categories__DeviceProtection_No internet service,-0.0597994654031358
+categories__DeviceProtection_Yes,0.00011709397199369166
+categories__TechSupport_No,0.20149274656937316
+categories__TechSupport_No internet service,-0.0597994654031358
+categories__TechSupport_Yes,-0.14218890431170408
+categories__StreamingTV_No,-0.04804851520718516
+categories__StreamingTV_No internet service,-0.0597994654031358
+categories__StreamingTV_Yes,0.1073523574648539
+categories__StreamingMovies_No,-0.05084998200042337
+categories__StreamingMovies_No internet service,-0.0597994654031358
+categories__StreamingMovies_Yes,0.1101538242580921
+categories__Contract_Month-to-month,0.49358977688664624
+categories__Contract_One year,-0.08731600711189758
+categories__Contract_Two year,-0.40676939292021586
+categories__PaperlessBilling_No,-0.15704604146043982
+categories__PaperlessBilling_Yes,0.1565504183149722
+categories__PaymentMethod_Bank transfer (automatic),-0.10608099388009724
+categories__PaymentMethod_Credit card (automatic),-0.10067629185147106
+categories__PaymentMethod_Electronic check,0.25744126740520734
+categories__PaymentMethod_Mailed check,-0.05117960481910622
+categories__tenure_group_0-12,0.28666669692021907
+categories__tenure_group_13-24,-0.12608489301018155
+categories__tenure_group_25-48,-0.13258821488952585
+categories__tenure_group_49-72,-0.028489212165978293
